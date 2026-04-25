@@ -16,3 +16,5 @@ just prepare
 just fmt
 just test
 ```
+
+Green PR branch for repo-ci watch-pr validation.
